@@ -117,9 +117,18 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
-STATIC_URL = 'static/'
+# URL pública para los archivos estáticos
+STATIC_URL = '/static/'
 
+# Carpeta donde Django recolectará todos los CSS al ejecutar collectstatic
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+
+# Si tienes una carpeta static global fuera de las apps, agrégala aquí (opcional)
+STATICFILES_DIRS = [
+    os.path.join(BASE_DIR, 'negocio/static'),
+]
+
+
 
 STORAGES = {
     "default": {
