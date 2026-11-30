@@ -1,0 +1,150 @@
+/* =========================================
+   Variables y Configuración Global
+   ========================================= */
+:root {
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --bg-color: #f8fafc;
+    --surface-color: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* =========================================
+   Encabezado y Navegación (.site-header)
+   ========================================= */
+.site-header {
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    padding: 1rem 2rem;
+}
+
+.site-header nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.site-header .logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-decoration: none;
+    margin-right: auto; /* Empuja los enlaces de usuario a la derecha */
+}
+
+.site-header nav span {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.site-header nav a:not(.logo) {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 500;
+    padding: 0.4rem 0.9rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.site-header nav a:not(.logo):hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* =========================================
+   Contenedor Principal (.container)
+   ========================================= */
+main.container {
+    flex: 1; /* Empuja el footer hacia abajo */
+    width: 100%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* =========================================
+   Mensajes de Django (.messages)
+   ========================================= */
+ul.messages {
+    list-style: none;
+    margin-bottom: 1.5rem;
+}
+
+li.message {
+    padding: 0.85rem 1.2rem;
+    border-radius: 6px;
+    margin-bottom: 0.75rem;
+    font-weight: 500;
+    border-left: 4px solid var(--primary-color);
+    background-color: #eff6ff;
+    color: #1e40af;
+}
+
+/* Etiquetas estándar de Django messages */
+li.message.success {
+    background-color: #f0fdf4;
+    border-left-color: #22c55e;
+    color: #166534;
+}
+
+li.message.error {
+    background-color: #fef2f2;
+    border-left-color: #ef4444;
+    color: #991b1b;
+}
+
+li.message.warning {
+    background-color: #fffbeb;
+    border-left-color: #f59e0b;
+    color: #92400e;
+}
+
+/* =========================================
+   Pie de Página (.site-footer)
+   ========================================= */
+.site-footer {
+    background-color: var(--surface-color);
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-top: auto;
+}
+
+/* =========================================
+   Diseño Responsivo (Móviles)
+   ========================================= */
+@media (max-width: 600px) {
+    .site-header nav {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+    
+    .site-header .logo {
+        width: 100%;
+        margin-bottom: 0.25rem;
+    }
+}
