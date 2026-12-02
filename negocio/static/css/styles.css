@@ -153,17 +153,20 @@ li.message.warning {
 /* Estilos generales para tablas */
 table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   margin-top: 20px;
-  background-color: #000000;
+  background-color: #fffdf0; /* Crema muy claro derivado del amarillo para legibilidad */
+  border: 1px solid #ffc900; /* Amarillo medio */
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px rgba(255, 136, 0, 0.15);
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
 /* Encabezados de la tabla */
 th {
-  background-color: #1e293b; /* Gris oscuro elegante */
+  background-color: #ff8800; /* Naranja vibrante (primer color de la paleta) */
   color: #ffffff;
   font-weight: 600;
   text-align: left;
@@ -173,13 +176,18 @@ th {
 /* Celdas de datos */
 td {
   padding: 12px 16px;
-  border-bottom: 1px solid #e2e8f0;
-  color: #334155;
+  border-bottom: 1px solid #ffef00; /* Amarillo brillante */
+  color: #422006; /* Marrón muy oscuro para alto contraste sobre fondo claro */
+}
+
+/* Quitar borde inferior a la última fila */
+tbody tr:last-child td {
+  border-bottom: none;
 }
 
 /* Efecto al pasar el mouse por una fila */
 tbody tr:hover {
-  background-color: #f8fafc;
+  background-color: #fffc00; /* Amarillo intenso al pasar el cursor */
 }
 
 /* Botones de acciones (Editar / Eliminar) */
@@ -189,24 +197,27 @@ td a {
   border-radius: 4px;
   text-decoration: none;
   font-size: 0.9rem;
-  font-weight: 500;
+  font-weight: 600;
   margin-right: 6px;
+  transition: background-color 0.2s ease;
 }
 
 /* Primer enlace (Editar) */
 td a:first-child {
-  background-color: #e0f2fe;
-  color: #0284c7;
+  background-color: #ffc900; /* Amarillo dorado */
+  color: #422006;
 }
+
 td a:first-child:hover {
-  background-color: #bae6fd;
+  background-color: #ffa200; /* Naranja claro */
 }
 
 /* Segundo enlace (Eliminar) */
-td a:last-child {
-  background-color: #fee2e2;
-  color: #dc2626;
+td a:nth-child(2) {
+  background-color: #ff8800; /* Naranja fuerte */
+  color: #ffffff;
 }
-td a:last-child:hover {
-  background-color: #fecaca;
+
+td a:nth-child(2):hover {
+  background-color: #e07700; /* Naranja más oscuro al pasar el cursor */
 }
