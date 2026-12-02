@@ -4,11 +4,11 @@
 :root {
     --primary-color: #ebac25;
     --primary-hover: #d8811d;
-    --bg-color: #ffffff;
-    --surface-color: #ffffff;
+    --bg-color: #61aeec;
+    --surface-color: #88f19a;
     --text-main: #1e293b;
     --text-muted: #64748b;
-    --border-color: #e2e8f0;
+    --border-color: #dd5454d7;
     --shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
